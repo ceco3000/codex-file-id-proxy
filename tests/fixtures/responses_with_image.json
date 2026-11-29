@@ -1,0 +1,19 @@
+{
+  "model": "deepseek-chat",
+  "input": [
+    {
+      "type": "message",
+      "role": "user",
+      "content": [
+        {
+          "type": "input_image",
+          "image_url": {
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9Y9Z3h8AAAAASUVORK5CYII="
+          },
+          "detail": "auto",
+          "x-extension": {"keep": true}
+        }
+      ]
+    }
+  ]
+}

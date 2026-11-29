@@ -1,0 +1,3 @@
+schema: spec-driven
+created: 2026-11-30
+goal: 将本机代理发布为 macOS LaunchAgent 服务，支持登录自启、崩溃重启与有界运行日志

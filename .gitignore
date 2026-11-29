@@ -1,0 +1,24 @@
+# Build outputs
+/target/
+/.cargo/
+/.cargo-home/
+
+# Local delivery-conductor state and approval material
+/.codex/
+
+# Local secrets and runtime configuration
+/.env
+/.env.*
+!/.env.example
+
+# Local cache and temporary files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.tmp
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/

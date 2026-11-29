@@ -1,0 +1,45 @@
+[package]
+name = "codex-file-id-proxy"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+license = "MIT"
+description = "Local DeepSeek Files API image offloading proxy for Codex"
+repository = "https://github.com/ceco3000/codex-file-id-proxy"
+
+[dependencies]
+axum = "0.8"
+base64 = "0.22"
+bytes = "1"
+clap = { version = "4", features = ["derive"] }
+futures-util = "0.3"
+http-body-util = "0.1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "multipart", "json"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
+secrecy = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value", "preserve_order"] }
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "fs", "io-util", "time", "sync"] }
+tokio-rusqlite = "0.10"
+tokio-util = { version = "0.7", features = ["io"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+filetime = "0.2"
+http = "1"
+rand = "0.9"
+serial_test = "3"
+tokio-stream = { version = "0.1", features = ["sync"] }
+tower = { version = "0.5", features = ["util"] }
+tracing-test = { version = "0.2", features = ["no-env-filter"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
